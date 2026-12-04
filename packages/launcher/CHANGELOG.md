@@ -1,5 +1,17 @@
 # @magnitudedev/cli
 
+## 0.3.18
+
+### Patch Changes
+
+- [`f5d75aa`](https://github.com/magnitudedev/magnitude/commit/f5d75aa4f259f6e83859dfcc6cba96c7cdd4a19d) Thanks [@thrgreenwald](https://github.com/thrgreenwald)! - Gate standing `ConvertForm::reference` measurement and `StreamedFigures.convert` on unified-memory executors so discrete GPUs (which place through their host tier and never execute `routed_land`'s device convert at runtime) neither run `routed_land` during standing assessment nor fail streamed MoE load preview on an unobtainable convert record ([#355](https://github.com/magnitudedev/magnitude/issues/355)).
+
+- [`650c041`](https://github.com/magnitudedev/magnitude/commit/650c0416d67d8a0305e0dbd2af41a344a00e0159) Thanks [@thrgreenwald](https://github.com/thrgreenwald)! - Improve tight-VRAM and older-GPU support across CUDA and Vulkan:
+  - Phase-accurate `Vision` XOR `Head` auxiliary residency and runtime `vision_idle` release so multimodal models with `mmproj` and `DFlash 2` fit together in 6 GB VRAM.
+  - Speed-aware drafter admission with `ModelAssessor::adopt` re-evaluation, plus CLI/ACN/OpenAPI single-source-of-truth wiring for `DrafterWithheldReason` and Explore storage sizing.
+  - `settle_bank` PCIe/chunk_div pricing and capacity-neutral conveyor widening on discrete GPUs to fix plain prefill regressions.
+  - Vulkan VRAM overcharge fixes (`recorded_graph_upload_bytes`, `VULKAN_BLOCK_SLACK`, driver-aware `VkDriverId` costs), `hard_least_object` allocator floor separation, Pascal SPIR-V workgroup reconvergence in `reduce_group_exclusive_add`, and Linux `KReclaimable` host-RAM accounting.
+
 ## 0.3.17
 
 ### Patch Changes
